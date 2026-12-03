@@ -1,0 +1,3 @@
+# Contributing
+
+Use Python 3.11–3.13 and a virtual environment. Install the package and test tooling with `python -m pip install -e . coverage`. Run `python -m unittest discover -s tests -v` and `python -m coverage run --branch --source=ssh_cert_fence -m unittest discover -s tests` before proposing changes. New rules require positive, negative and boundary tests, documentation, synthetic fixtures and explicit limitations. Do not weaken policy defaults or change release controls to bypass a failing test. Keep diagrams in `docs/images/` synchronized with behavior. Use small PRs, descriptive commits, and no real keys, user certificates, or secrets. Report security flaws privately via SECURITY.md.

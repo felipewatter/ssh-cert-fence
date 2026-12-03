@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "contracts": {
+    "api": {
+      "cas": [
+        "SHA256:j9HnZln07dKnVK4coWR3RfsCI7Nljjzn39nzRViEl3Q"
+      ],
+      "principals": [
+        "ops",
+        "deploy"
+      ],
+      "networks": [
+        "192.0.2.0/24",
+        "2001:db8::/32"
+      ],
+      "extensions": [
+        "permit-pty"
+      ],
+      "force_command": null,
+      "max_lifetime": 3600,
+      "min_remaining": 60
+    },
+    "batch": {
+      "cas": [
+        "SHA256:j9HnZln07dKnVK4coWR3RfsCI7Nljjzn39nzRViEl3Q"
+      ],
+      "principals": [
+        "ops",
+        "deploy"
+      ],
+      "networks": [
+        "192.0.2.0/24",
+        "2001:db8::/32"
+      ],
+      "extensions": [
+        "permit-pty"
+      ],
+      "force_command": null,
+      "max_lifetime": 3600,
+      "min_remaining": 60
+    },
+    "deploy": {
+      "cas": [
+        "SHA256:j9HnZln07dKnVK4coWR3RfsCI7Nljjzn39nzRViEl3Q"
+      ],
+      "principals": [
+        "ops",
+        "deploy"
+      ],
+      "networks": [
+        "192.0.2.0/24",
+        "2001:db8::/32"
+      ],
+      "extensions": [
+        "permit-pty"
+      ],
+      "force_command": null,
+      "max_lifetime": 3600,
+      "min_remaining": 60
+    },
+    "ops": {
+      "cas": [
+        "SHA256:j9HnZln07dKnVK4coWR3RfsCI7Nljjzn39nzRViEl3Q"
+      ],
+      "principals": [
+        "ops",
+        "deploy"
+      ],
+      "networks": [
+        "192.0.2.0/24",
+        "2001:db8::/32"
+      ],
+      "extensions": [
+        "permit-pty"
+      ],
+      "force_command": null,
+      "max_lifetime": 3600,
+      "min_remaining": 60
+    }
+  },
+  "revoked_serials": [
+    {
+      "ca": "SHA256:j9HnZln07dKnVK4coWR3RfsCI7Nljjzn39nzRViEl3Q",
+      "serial": 90
+    }
+  ],
+  "revoked_keys": [],
+  "revocations_as_of": 1799999970,
+  "max_revocation_age": 300
+}
